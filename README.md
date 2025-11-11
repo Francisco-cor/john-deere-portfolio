@@ -1,17 +1,17 @@
 # John Deere Portfolio
 
-🚜 **Professional Portfolio — Francisco Cordero Aguero**  
+**Professional Portfolio — Francisco Cordero Aguero**  
 *Software Engineer (.NET | React | AWS) with background in Mechatronics*
 
 ---
 
-### 🧭 Overview
+### Overview
 This repository serves as my professional portfolio developed specifically for **John Deere’s Software Engineer**  
 It contains my **technical projects**, **resume**, and **cover letter**
 
 ---
 
-### 🧩 Repositories
+### Repositories
 
 | Project | Description | Stack |
 |----------|--------------|--------|
@@ -22,7 +22,7 @@ It contains my **technical projects**, **resume**, and **cover letter**
 
 ---
 
-### 🧠 Technical Highlights
+### Technical Highlights
 
 - **.NET 8 & C#** — Development of REST and WebSocket services with health checks, middleware, and observability tools.  
 - **Database Design** — Oracle and SQLite with EF Core, using migrations, indexing, and optimized queries for telemetry data.  
@@ -33,21 +33,21 @@ It contains my **technical projects**, **resume**, and **cover letter**
 
 ---
 
-### 📄 Documents
+### Documents
 
 - **[Curriculum Vitae (EN)](./CV_Francisco_Cordero.pdf)**  
 - **[Cover Letter (ES)](./Carta_Presentacion.pdf)** 
 
 ---
 
-### 🌐 Profiles
+### Profiles
 
 - [**LinkedIn — Francisco Cordero Aguero**](https://www.linkedin.com/in/francisco-cordero-aguero-814446276)  
 - [**GitHub — @Francisco-cor**](https://github.com/Francisco-cor)
 
 ---
 
-### 💬 Contact
+### Contact
 
 📍 Torreón, Coahuila, México  
 📧 francisco.cor.ag@gmail.com  
