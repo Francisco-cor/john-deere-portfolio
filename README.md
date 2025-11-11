@@ -35,8 +35,8 @@ It contains my **technical projects**, **resume**, and **cover letter**
 
 ### 📄 Documents
 
-- **[Curriculum Vitae (EN)](../CV_Francisco_Cordero.pdf)**  
-- **[Cover Letter (ES)](../Carta_Presentacion.pdf)** 
+- **[Curriculum Vitae (EN)](./CV_Francisco_Cordero.pdf)**  
+- **[Cover Letter (ES)](./Carta_Presentacion.pdf)** 
 
 ---
 
