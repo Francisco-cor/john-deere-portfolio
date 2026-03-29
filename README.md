@@ -1,26 +1,24 @@
 # Francisco Cordero Aguero
 **Full-Stack Software Engineer | Mechatronics Engineer**
 
-Full-Stack Developer with a Mechatronics background
-
 ---
 
-### 🚀 Projects
+###  Projects
 *A curated list of my technical work and architectural implementations.*
 
-#### 🛠️ [Event-Driven Inventory ERP](https://github.com/Francisco-cor/Inventory_ERP_BullMQ)
+####  [Event-Driven Inventory ERP](https://github.com/Francisco-cor/Inventory_ERP_BullMQ)
 **Stack:** Node.js · TypeScript · PostgreSQL · Redis (BullMQ) · React · Docker
 - **Architecture:** Event-driven microservices using the **Saga pattern** for eventual consistency across product, order, and stock domains.
 - **Key Features:** Server-Sent Events (SSE) for real-time observability, distributed SLA monitoring, Dead Letter Queues (DLQ), and idempotency guarantees.
 - **Reliability:** End-to-end traceability via Correlation IDs and fully containerized with Docker Compose.
 
-#### 🏗️ [CI/CD Pipeline & Infrastructure as Code](https://github.com/Francisco-cor/Pipeline_CI-CD_IaC)
+####  [CI/CD Pipeline & Infrastructure as Code](https://github.com/Francisco-cor/Pipeline_CI-CD_IaC)
 **Stack:** Terraform · GitHub Actions · AWS ECS Fargate · Docker
 - **Automation:** Automated deployment for Node.js microservices with linting, testing, and Docker builds.
 - **Security:** OIDC authentication for AWS (zero long-lived credentials) and centralized secrets via AWS Secrets Manager.
 - **Resilience:** Nginx sidecar proxy and deployment circuit breakers for automatic rollbacks.
 
-#### 📊 [Real-Time Manufacturing Dashboard](https://github.com/Francisco-cor/manufacturing-dashboard)
+####  [Real-Time Manufacturing Dashboard](https://github.com/Francisco-cor/manufacturing-dashboard)
 **Stack:** Node.js · Express · React · TypeScript · WebSocket · Docker
 - **Real-Time Data:** Delivers production metrics via WebSockets with a REST API for historical data analysis.
 - **Frontend:** Responsive Vite + React dashboard optimized for factory-floor monitoring.
@@ -32,7 +30,7 @@ Full-Stack Developer with a Mechatronics background
 
 ---
 
-### 💻 Technical Skills
+###  Technical Skills
 
 | Category | Technologies |
 | :--- | :--- |
@@ -45,26 +43,26 @@ Full-Stack Developer with a Mechatronics background
 
 ---
 
-### 🎓 Education
+###  Education
 **B.Eng. Mechatronics & Process Control Systems**  
 *Universidad La Salle Laguna, Durango (2020 – 2024)*  
 **Thesis:** Machine Vision System for PPE Detection — Real-time computer vision model for industrial safety compliance.
 
 ---
 
-### 📄 Documents
+###  Documents
 - [**Curriculum Vitae**](./CV_Francisco_Cordero.pdf)
 - [**Cover Letter**](./Cover_Letter.pdf)
 
 ---
 
-### 🌐 Profiles
+###  Profiles
 - [**LinkedIn — Francisco Cordero Aguero**](https://www.linkedin.com/in/francisco-cordero-aguero-814446276)
 - [**GitHub — @Francisco-cor**](https://github.com/Francisco-cor)
 
 ---
 
-### 📍 Contact
+###  Contact
 - 📍 Torreón, Coahuila, México
 - 📧 [francisco.cor.ag@gmail.com](mailto:francisco.cor.ag@gmail.com)
 - 📞 +52 871 409 3476
