@@ -4,7 +4,7 @@
 ---
 
 ###  Projects
-*A curated list of my technical work and architectural implementations.*
+*A curated list of my technical work.*
 
 ####  [Event-Driven Inventory ERP](https://github.com/Francisco-cor/Inventory_ERP_BullMQ)
 **Stack:** Node.js · TypeScript · PostgreSQL · Redis (BullMQ) · React · Docker
@@ -23,7 +23,7 @@
 - **Real-Time Data:** Delivers production metrics via WebSockets with a REST API for historical data analysis.
 - **Frontend:** Responsive Vite + React dashboard optimized for factory-floor monitoring.
 
-#### 🛰️ [High-Performance Telemetry Ingestion](https://github.com/Francisco-cor/telemetry-api)
+####  [High-Performance Telemetry Ingestion](https://github.com/Francisco-cor/telemetry-api)
 **Stack:** .NET 8 · Oracle · AWS ECS Fargate · GitHub Actions
 - **Efficiency:** Minimal API designed for massive event ingestion with keyset pagination and rate limiting.
 - **Observability:** Structured JSON logging (Serilog) and Correlation ID tracing.
